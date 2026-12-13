@@ -67,6 +67,62 @@ h1 span {
   font-size: 15px;
 }
 
+.name-form {
+  margin-bottom: 20px;
+  padding: 16px;
+  border: 1px solid #e8e6de;
+  border-radius: 12px;
+  background: #fbfbf8;
+}
+
+.name-form[hidden] {
+  display: none;
+}
+
+.name-form label {
+  display: block;
+  margin-bottom: 9px;
+  color: #626456;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.name-entry {
+  display: flex;
+  gap: 8px;
+}
+
+.name-entry input {
+  min-width: 0;
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #e6e5dc;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+.name-entry input:focus {
+  border-color: #9da879;
+  box-shadow: 0 0 0 3px rgb(157 168 121 / 17%);
+}
+
+.name-entry button {
+  padding: 0 13px;
+  border: 0;
+  border-radius: 8px;
+  background: #e8ebdf;
+  color: #56613f;
+  font: 600 13px "DM Sans", sans-serif;
+  cursor: pointer;
+}
+
+.name-entry button:hover {
+  background: #dce1ce;
+}
+
 .task-form {
   display: flex;
   gap: 10px;
@@ -221,5 +277,9 @@ h1 span {
 
   .task-form button {
     min-height: 45px;
+  }
+
+  .name-entry button {
+    min-height: 42px;
   }
 }

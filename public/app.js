@@ -1,9 +1,31 @@
 const form = document.querySelector("#task-form");
+const nameForm = document.querySelector("#name-form");
+const nameInput = document.querySelector("#user-name");
+const welcome = document.querySelector("#welcome");
 const input = document.querySelector("#task-title");
 const list = document.querySelector("#task-list");
 const count = document.querySelector("#task-count");
 const emptyState = document.querySelector("#empty-state");
 const message = document.querySelector("#message");
+
+function showWelcome(name) {
+  welcome.textContent = `Small steps add up, ${name}. What’s on your mind?`;
+  nameForm.hidden = true;
+}
+
+const savedName = localStorage.getItem("little-list-name");
+if (savedName) {
+  showWelcome(savedName);
+}
+
+nameForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const name = nameInput.value.trim();
+  if (!name) return;
+
+  localStorage.setItem("little-list-name", name);
+  showWelcome(name);
+});
 
 async function request(url, options) {
   const response = await fetch(url, options);

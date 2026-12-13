@@ -12,6 +12,7 @@ npm start
 Open [http://localhost:3000](http://localhost:3000). Set the `PORT` environment variable to use a different port.
 
 Tasks are stored in memory and will reset when the server restarts.
+Your name is saved in this browser so the app only asks once.
 
 ## API
 

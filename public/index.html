@@ -13,8 +13,16 @@
       <header class="header">
         <p class="eyebrow">YOUR DAY, IN FOCUS</p>
         <h1>Little List<span>.</span></h1>
-        <p class="subtitle">Small steps add up. What’s on your mind?</p>
+        <p id="welcome" class="subtitle">Small steps add up. What’s on your mind?</p>
       </header>
+
+      <form id="name-form" class="name-form">
+        <label for="user-name">First, what should we call you?</label>
+        <div class="name-entry">
+          <input id="user-name" name="name" type="text" maxlength="80" placeholder="Your name" autocomplete="given-name" required>
+          <button type="submit">Save name</button>
+        </div>
+      </form>
 
       <form id="task-form" class="task-form">
         <label class="sr-only" for="task-title">Add a task</label>
