@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ef">
+    <title>Little List — Tasks</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main class="panel">
+      <header class="header">
+        <p class="eyebrow">YOUR DAY, IN FOCUS</p>
+        <h1>Little List<span>.</span></h1>
+        <p class="subtitle">Small steps add up. What’s on your mind?</p>
+      </header>
+
+      <form id="task-form" class="task-form">
+        <label class="sr-only" for="task-title">Add a task</label>
+        <input id="task-title" name="title" type="text" maxlength="160" placeholder="e.g. Water the plants" autocomplete="off" required>
+        <button type="submit">Add task <span aria-hidden="true">+</span></button>
+      </form>
+
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+      <section aria-labelledby="list-heading">
+        <div class="list-heading">
+          <h2 id="list-heading">Today</h2>
+          <span id="task-count" class="task-count">0 tasks</span>
+        </div>
+        <ul id="task-list" class="task-list"></ul>
+        <p id="empty-state" class="empty-state">A clear list is a lovely place to start.</p>
+      </section>
+    </main>
+  </body>
+</html>
